@@ -33,7 +33,7 @@ function checkInputs() {
 }
 
 if (passwordCheckValue === '') {
-  setErrorFor(password, 'Password Check cannot be empty')
+  setErrorFor(passwordCheck, 'Password Check cannot be empty')
 } else if (passwordValue !== passwordCheckValue) {
   setErrorFor(passwordCheck, 'Password does not match')
 } else {
