@@ -15,3 +15,10 @@ body {
   overflow: hidden;
   margin: 0;
 }
+
+.container {
+  background-color: bisque;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
