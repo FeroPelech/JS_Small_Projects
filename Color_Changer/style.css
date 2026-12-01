@@ -29,3 +29,8 @@ body {
   border: none;
   border-radius: 5px;
 }
+
+.btn:hover {
+  scale: 1.1;
+  background-color: rgb(234, 231, 231);
+}
