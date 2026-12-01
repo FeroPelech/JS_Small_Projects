@@ -28,6 +28,7 @@ body {
   background-color: rgb(222, 220, 220);
   border: none;
   border-radius: 5px;
+  cursor: pointer;
 }
 
 .btn:hover {
