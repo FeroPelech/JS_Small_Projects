@@ -1,2 +1,2 @@
 const red = document.querySelector('.red')
-console.log(red)
+const blue = document.querySelector('.blue')
