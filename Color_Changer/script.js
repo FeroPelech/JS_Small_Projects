@@ -10,3 +10,7 @@ red.addEventListener('click', () => {
 blue.addEventListener('click', () => {
   document.body.style.backgroundColor = 'blue'
 })
+
+yellow.addEventListener('click', () => {
+  console.log('yellow')
+})
