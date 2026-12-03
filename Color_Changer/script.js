@@ -4,5 +4,9 @@ const yellow = document.querySelector('.yellow')
 const silver = document.querySelector('.silver')
 
 red.addEventListener('click', () => {
-  console.log('red')
+  document.body.style.backgroundColor = 'red'
+})
+
+blue.addEventListener('click', () => {
+  console.log('blue')
 })
