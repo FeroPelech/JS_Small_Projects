@@ -8,5 +8,5 @@ red.addEventListener('click', () => {
 })
 
 blue.addEventListener('click', () => {
-  console.log('blue')
+  document.body.style.backgroundColor = 'blue'
 })
