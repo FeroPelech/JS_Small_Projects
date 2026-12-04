@@ -14,3 +14,5 @@ blue.addEventListener('click', () => {
 yellow.addEventListener('click', () => {
   document.body.style.backgroundColor = 'yellow'
 })
+
+silver.addEventListener('click', () => {})
