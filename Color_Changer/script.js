@@ -2,6 +2,7 @@ const red = document.querySelector('.red')
 const blue = document.querySelector('.blue')
 const yellow = document.querySelector('.yellow')
 const silver = document.querySelector('.silver')
+const white = document.querySelector('.white')
 
 red.addEventListener('click', () => {
   document.body.style.backgroundColor = 'red'
