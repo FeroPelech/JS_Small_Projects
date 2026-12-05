@@ -20,4 +20,6 @@ silver.addEventListener('click', () => {
   document.body.style.backgroundColor = 'silver'
 })
 
-white.addEventListener('click', () => {})
+white.addEventListener('click', () => {
+  document.body.style.backgroundColor = 'white'
+})
