@@ -25,4 +25,6 @@ white.addEventListener('click', () => {
   document.body.style.backgroundColor = 'white'
 })
 
-green.addEventListener('click', () => {})
+green.addEventListener('click', () => {
+  document.body.style.backgroundColor = 'green'
+})
