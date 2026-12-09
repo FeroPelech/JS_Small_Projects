@@ -5,3 +5,11 @@ body {
   justify-content: center;
   height: 100vh;
 }
+
+.container {
+  width: 500px;
+  height: 500px;
+  background-color: aqua;
+  border-radius: 15px;
+  border: 2px solid black;
+}
