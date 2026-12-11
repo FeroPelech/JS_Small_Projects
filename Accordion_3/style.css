@@ -29,19 +29,6 @@ button {
 }
 
 .Kotlin2 {
-  visibility: hidden;
-  max-height: 0px;
-  margin: 5px;
-}
-
-.Kotlin3 {
-  visibility: hidden;
-  max-height: 0px;
-  margin: 5px;
-}
-
-.Kotlin4 {
-  visibility: hidden;
-  max-height: 0px;
+  display: none;
   margin: 5px;
 }
