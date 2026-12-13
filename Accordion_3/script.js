@@ -4,5 +4,6 @@ const text1 = document.querySelector('.text1')
 kotlin1.addEventListener('click', () => {
   var visibilityCheck = getComputedStyle(text1).display
   if (visibilityCheck == 'none') {
+    text1.style.display = 'block'
   }
 })
