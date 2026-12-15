@@ -11,3 +11,5 @@ kotlin1.addEventListener('click', () => {
     text1.style.display = 'none'
   }
 })
+
+kotlin2.addEventListener('click', () => {})
