@@ -12,4 +12,6 @@ kotlin1.addEventListener('click', () => {
   }
 })
 
-kotlin2.addEventListener('click', () => {})
+kotlin2.addEventListener('click', () => {
+  var visibilityCheck = getComputedStyle(text2).display
+})
