@@ -22,3 +22,7 @@ kotlin2.addEventListener('click', () => {
     text2.style.display = 'none'
   }
 })
+
+kotlin3.addEventListener('click', () => {
+  console.log('3')
+})
