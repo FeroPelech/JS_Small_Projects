@@ -16,5 +16,7 @@ kotlin2.addEventListener('click', () => {
   var visibilityCheck = getComputedStyle(text2).display
   if (visibilityCheck == 'none') {
     text2.style.display = 'block'
+  } else {
+    text2.style.display = 'none'
   }
 })
