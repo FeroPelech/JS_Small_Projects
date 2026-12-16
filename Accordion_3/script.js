@@ -3,6 +3,7 @@ const text1 = document.querySelector('.text1')
 const kotlin2 = document.querySelector('.kotlin2')
 const text2 = document.querySelector('.text2')
 const kotlin3 = document.querySelector('.kotlin3')
+const text3 = document.querySelector('.text3')
 
 kotlin1.addEventListener('click', () => {
   var visibilityCheck = getComputedStyle(text1).display
