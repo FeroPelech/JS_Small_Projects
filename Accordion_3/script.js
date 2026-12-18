@@ -28,5 +28,6 @@ kotlin3.addEventListener('click', () => {
   if (visibilityCheck == 'none') {
     text3.style.display = 'block'
   } else {
+    text3.style.display = 'none'
   }
 })
