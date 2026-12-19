@@ -33,3 +33,5 @@ kotlin3.addEventListener('click', () => {
     text3.style.display = 'none'
   }
 })
+
+kotlin4.addEventListener('click', () => {})
