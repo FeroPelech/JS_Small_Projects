@@ -39,5 +39,6 @@ kotlin4.addEventListener('click', () => {
   if (visibilityCheck == 'none') {
     text4.style.display = 'block'
   } else {
+    text4.style.display = 'none'
   }
 })
