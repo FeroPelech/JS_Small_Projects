@@ -14,3 +14,10 @@ body {
   flex-direction: column;
   background: linear-gradient(to bottom, #3494e6, #ec6ead);
 }
+
+.container {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
