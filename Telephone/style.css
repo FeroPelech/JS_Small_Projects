@@ -31,3 +31,9 @@ input {
   border-radius: 5px;
   margin-bottom: 10px;
 }
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
