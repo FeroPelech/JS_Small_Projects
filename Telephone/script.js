@@ -3,5 +3,7 @@ let firstspace = ' '
 
 input.addEventListener('input', (e) => {
   const inputValue = e.target.value
-  console.log(inputValue)
+  if (inputValue.length === 3) {
+    console.log('jop')
+  }
 })
