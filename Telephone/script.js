@@ -6,4 +6,7 @@ input.addEventListener('input', (e) => {
   if (inputValue.length === 7) {
     e.target.value = inputValue + firstspace
   }
+  if (inputValue.length === 11) {
+    console.log('Jozko')
+  }
 })
