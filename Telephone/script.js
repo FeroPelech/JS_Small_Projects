@@ -7,6 +7,6 @@ input.addEventListener('input', (e) => {
     e.target.value = inputValue + firstspace
   }
   if (inputValue.length === 11) {
-    console.log('Jozko')
+    e.target.value = inputValue + firstspace
   }
 })
