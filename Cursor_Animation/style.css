@@ -18,3 +18,9 @@ nav {
   align-items: center;
   margin: auto;
 }
+
+.nav-links {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+}
