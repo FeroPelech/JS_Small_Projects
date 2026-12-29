@@ -24,3 +24,9 @@ nav {
   justify-content: space-evenly;
   list-style: none;
 }
+
+.nav-links li {
+  padding: 2rem;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
