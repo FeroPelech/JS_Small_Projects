@@ -10,13 +10,19 @@ body {
   background: linear-gradient(315deg, #b8c6db 0%, #f5f7fa 74%);
 }
 
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
 nav {
   display: flex;
   justify-content: space-between;
-  min-height: 100vh;
   width: 90%;
   align-items: center;
-  margin: auto;
+  justify-content: center;
 }
 
 .nav-links {
