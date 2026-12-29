@@ -36,3 +36,18 @@ nav {
   font-size: 1.9rem;
   font-weight: 800;
 }
+
+.cursor {
+  position: absolute;
+  width: 3rem;
+  height: 3rem;
+  border: 2px solid grey;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  transition-property: background, transform;
+  transform-origin: 100%, 100%;
+  z-index: -1;
+  backdrop-filter: grayscale();
+}
