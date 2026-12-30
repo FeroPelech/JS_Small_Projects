@@ -56,3 +56,7 @@ nav {
   transform: scale(2);
   background: black;
 }
+
+.link-hovering {
+  color: #fff;
+}
