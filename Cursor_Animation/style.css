@@ -51,3 +51,8 @@ nav {
   z-index: -1;
   backdrop-filter: grayscale();
 }
+
+.link-animate {
+  transform: scale(2);
+  background: black;
+}
