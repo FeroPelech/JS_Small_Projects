@@ -7,5 +7,5 @@ function moveCursor(e) {
 }
 
 function updateCursorPosition(e) {
-  console.log('koj')
+  customCursor.computedStyleMap.top = e.pageY + 'px'
 }
