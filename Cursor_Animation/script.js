@@ -1,5 +1,9 @@
 const customCursor = document.querySelector('.cursor')
 
-function moveCursor(e) {
-  console.log('hje')
+document.addEventListener('mousemove', moveCursor)
+
+function moveCursor(e) {}
+
+function updateCursorPosition(e) {
+  console.log('koj')
 }
