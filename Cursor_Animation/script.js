@@ -11,3 +11,5 @@ function updateCursorPosition(e) {
   customCursor.computedStyleMap.top = e.pageY + 'px'
   customCursor.computedStyleMap.left = e.pageX + 'px'
 }
+
+navLinks.forEach((link) => {})
