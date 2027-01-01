@@ -12,4 +12,6 @@ function updateCursorPosition(e) {
   customCursor.computedStyleMap.left = e.pageX + 'px'
 }
 
-navLinks.forEach((link) => {})
+navLinks.forEach((link) => {
+  link.addEventListener('moseenter', () => {})
+})
