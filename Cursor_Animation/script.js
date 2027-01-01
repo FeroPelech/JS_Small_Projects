@@ -13,5 +13,9 @@ function updateCursorPosition(e) {
 }
 
 navLinks.forEach((link) => {
-  link.addEventListener('moseenter', () => {})
+  link.addEventListener('moseenter', () => {
+    animateCursor()
+  })
 })
+
+function animateCursor() {}
