@@ -1,4 +1,5 @@
 const customCursor = document.querySelector('.cursor')
+const navLinks = document.querySelectorAll('.nav-links li')
 
 document.addEventListener('mousemove', moveCursor)
 
